@@ -1,6 +1,8 @@
 <img src="media/smil.png" width=500>
 <img src="smil.png" width=500>
 
+![](https://github.com/media-toolchain/media-toolchain.github.io/blob/master/media/SMIL.png?raw=true)
+
 notes
 
 - what are the design goals?
